@@ -1,0 +1,11 @@
+{
+  "name": "backend",
+  "private": true,
+  "version": "0.0.1",
+  "scripts": {
+    "dev": ".venv/Scripts/uvicorn app.main:app --reload --port 8000",
+    "dev:unix": ".venv/bin/uvicorn app.main:app --reload --port 8000",
+    "migrate": ".venv/Scripts/alembic upgrade head",
+    "migrate:gen": ".venv/Scripts/alembic revision --autogenerate -m"
+  }
+}
